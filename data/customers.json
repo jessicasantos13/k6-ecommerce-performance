@@ -1,0 +1,7 @@
+[
+  { "name": "Ana Teste",    "emailPrefix": "ana",    "password": "Perf@12345", "quantity": 1 },
+  { "name": "Bruno Teste",  "emailPrefix": "bruno",  "password": "Perf@12345", "quantity": 2 },
+  { "name": "Carla Teste",  "emailPrefix": "carla",  "password": "Perf@12345", "quantity": 1 },
+  { "name": "Diego Teste",  "emailPrefix": "diego",  "password": "Perf@12345", "quantity": 3 },
+  { "name": "Elisa Teste",  "emailPrefix": "elisa",  "password": "Perf@12345", "quantity": 2 }
+]

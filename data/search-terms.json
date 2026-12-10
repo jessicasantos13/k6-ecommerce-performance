@@ -1,0 +1,8 @@
+[
+  { "q": "notebook", "category": "Computers", "minPrice": 1, "maxPrice": 5000 },
+  { "q": "notebook", "category": "",          "minPrice": "", "maxPrice": "" },
+  { "q": "pro",      "category": "",          "minPrice": 10, "maxPrice": 1000 },
+  { "q": "mouse",    "category": "",          "minPrice": "", "maxPrice": "" },
+  { "q": "teclado",  "category": "",          "minPrice": "", "maxPrice": "" },
+  { "q": "monitor",  "category": "",          "minPrice": "", "maxPrice": 3000 }
+]
